@@ -1,15 +1,9 @@
 # Hi, I'm Angelos
 
-I'm currently studying for a BSc (Hons) in Computer Science at Metropolitan College in Greece. My earlier university programming coursework at the University of Ioannina included Java, C, object-oriented programming, data structures, algorithms and software development.
+I study Computer Science at Metropolitan College and work at a hotel in Nafplio, Greece. At work I troubleshoot everything from booking software to smart locks. In my own time I build Windows tools and web apps.
 
-I learn best by building small programs, testing them and working through problems when they break.
+- [MW2 Control](https://github.com/angelosmiliotis/mw2-control) is a C# desktop app I built to keep my game settings in one place. It can restore them when the game resets them.
+- [PetNest](https://github.com/angelosmiliotis/pet-shop) is a pet shop prototype built with Next.js and TypeScript. You can try the catalogue and shopping cart with sample data.
+- [Java coursework](https://github.com/angelosmiliotis/java-oop-coursework) includes four assignments from the University of Ioannina, from a circular queue to a predator-prey simulation.
 
-## Projects
-
-- **[Java OOP Coursework](https://github.com/angelosmiliotis/java-oop-coursework)** — Four individual assignments from my previous university coursework at the University of Ioannina: a circular queue, a toroidal grid game, console dominoes and a predator-prey simulation. They gave me practical experience with Java 8, OOP, data structures and debugging.
-
-- **Product Price Data Manager** — A three-person Java 8 project from my previous university coursework at the University of Ioannina, for loading, analysing and visualising historical commodity-price data. The team completed the required application behaviour from a course-provided starting structure. The source is not public.
-
-- **[MW2 Control](https://github.com/angelosmiliotis/mw2-control)** — My main personal software project: a C#/.NET Windows utility for adjusting FOV, frame rate, audio and visual settings in Modern Warfare 2 (2009). I have worked on its features, testing, documentation and public releases.
-- 
-[LinkedIn](https://www.linkedin.com/in/angelos-miliotis-21300b34a)
+[LinkedIn](https://www.linkedin.com/in/angelos-miliotis-21300b34a/)
