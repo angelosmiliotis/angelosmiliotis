@@ -1,6 +1,6 @@
 # Hi, I'm Angelos
 
-I study Computer Science at Metropolitan College and work at a hotel in Nafplio, Greece. At work I troubleshoot everything from booking software to smart locks. In my own time I build Windows tools and web apps.
+I study Computer Science at Metropolitan College. I build Windows apps in C# and websites with Next.js and TypeScript. You'll also find some of my Java coursework here.
 
 - [MW2 Control](https://github.com/angelosmiliotis/mw2-control) is a C# desktop app I built to keep my game settings in one place. It can restore them when the game resets them.
 - [PetNest](https://github.com/angelosmiliotis/pet-shop) is a pet shop prototype built with Next.js and TypeScript. You can try the catalogue and shopping cart with sample data.
